@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GronIT — Green Computing Club (PES)
 
-## Getting Started
+GronIT is a student-led club at PES University focused on promoting sustainable and green computing practices through education, projects, and community events. We bring together students, researchers, and industry partners to explore energy-efficient software, eco-friendly hardware, and responsible computing approaches.
 
-First, run the development server:
+Mission
+- Empower green computing through innovation, research, and sustainable practices.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Core activities
+- Workshops & seminars: hands-on sessions on energy-aware development, low-power systems, and sustainable cloud practices.
+- Events & hackathons: collaborative challenges that build practical solutions for environmental impact reduction.
+- Research & projects: student projects and collaborations with faculty on energy-efficient algorithms and systems.
+- Publications & blogs: articles, case studies, and tutorials on sustainable computing topics.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Who should join
+- Students interested in sustainability, cloud/edge computing, embedded systems, hardware efficiency, and software optimization.
+- Researchers and faculty who want to mentor or collaborate on green-computing projects.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+How to join
+- Follow our social channels for updates: Instagram [gronit_pes](https://www.instagram.com/gronit_pes/) and LinkedIn [GronIT PES](https://www.linkedin.com/company/gron-it-pes).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Get involved
+- Propose a project, lead a workshop, write for our blog, or organize an event. We value cross-discipline collaboration and student leadership.
 
-## Learn More
+Contact & links
+- Website: https://gronit-pes.vercel.app/
+- Email: gronit@pes.edu
+- Instagram: https://www.instagram.com/gronit_pes/
+- LinkedIn: https://www.linkedin.com/company/gron-it-pes
 
-To learn more about Next.js, take a look at the following resources:
+Acknowledgements
+- Supported by PES faculty, student volunteers, and community partners.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
